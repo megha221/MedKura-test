@@ -1,0 +1,114 @@
+.page {
+  width: 100%;
+}
+
+.back {
+  margin-bottom: 1.5rem;
+  background: none;
+  border: none;
+  color: var(--color-primary);
+  font-size: 0.95rem;
+}
+
+.back:hover {
+  text-decoration: underline;
+}
+
+.card {
+  background: var(--color-surface);
+  border-radius: var(--radius);
+  padding: 2rem;
+  border: 1px solid var(--color-border);
+}
+
+.card h1 {
+  margin: 0 0 1.5rem 0;
+  font-size: 1.5rem;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem 2rem;
+  margin-bottom: 2rem;
+  color: var(--color-text-muted);
+}
+
+.meta strong {
+  color: var(--color-text);
+  margin-right: 0.5rem;
+}
+
+.errorBanner {
+  padding: 1rem;
+  background: rgba(244, 33, 46, 0.15);
+  color: var(--color-error);
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+}
+
+.statusSection {
+  margin-bottom: 2rem;
+}
+
+.statusSection h3 {
+  margin: 0 0 1rem 0;
+  font-size: 1rem;
+  color: var(--color-text-muted);
+}
+
+.statusBtns {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.statusBtn {
+  padding: 0.5rem 1rem;
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  color: var(--color-text);
+  border-radius: 8px;
+}
+
+.statusBtn:hover:not(:disabled) {
+  background: var(--color-surface-hover);
+}
+
+.statusBtn:disabled {
+  opacity: 0.6;
+}
+
+.activeBtn {
+  padding: 0.5rem 1rem;
+  background: var(--color-primary);
+  border: none;
+  color: var(--color-bg);
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.summary {
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--color-border);
+}
+
+.summary h3 {
+  margin: 0 0 0.75rem 0;
+  font-size: 1rem;
+}
+
+.summary p {
+  margin: 0;
+  color: var(--color-text-muted);
+  line-height: 1.6;
+}
+
+.loading {
+  color: var(--color-text-muted);
+  padding: 3rem;
+}
+
+.error {
+  color: var(--color-error);
+  padding: 2rem;
+}
